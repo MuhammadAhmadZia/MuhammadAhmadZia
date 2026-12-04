@@ -1,0 +1,64 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1280" height="340" viewBox="0 0 1280 340" role="img" aria-labelledby="t d">
+  <title id="t">Muhammad Ahmad Zia (Ahmad Zia): AI cost, security and energy optimization for ecommerce</title>
+  <desc id="d">Banner for the GitHub profile of Ahmad Zia, AI consultant and green AI researcher at the University of Lahore, author of 30 open-source tools for AI cost, AI security, AI search visibility and sustainable ecommerce.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#0d2018"/>
+      <stop offset="1" stop-color="#16352a"/>
+    </linearGradient>
+    <radialGradient id="glow" cx="0.85" cy="0.2" r="0.6">
+      <stop offset="0" stop-color="#3a7a4e" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#3a7a4e" stop-opacity="0"/>
+    </radialGradient>
+    <pattern id="grid" width="32" height="32" patternUnits="userSpaceOnUse">
+      <path d="M32 0H0V32" fill="none" stroke="#c5dfc9" stroke-opacity="0.06" stroke-width="1"/>
+    </pattern>
+    <style>
+      .name{font:700 58px Georgia,'Times New Roman',serif;fill:#f3f0e8;letter-spacing:-0.5px}
+      .alias{font:400 22px Georgia,serif;fill:#c5dfc9;font-style:italic}
+      .tag{font:600 23px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#f3f0e8}
+      .sub{font:400 17px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#c5dfc9}
+      .chip{font:600 15px -apple-system,'Segoe UI',Helvetica,Arial,sans-serif;fill:#0d2018}
+      .url{font:600 16px ui-monospace,SFMono-Regular,Menlo,Consolas,monospace;fill:#c5dfc9}
+      .pulse{animation:p 3.2s ease-in-out infinite}
+      .d2{animation-delay:.8s}.d3{animation-delay:1.6s}.d4{animation-delay:2.4s}
+      @keyframes p{0%,100%{opacity:.25}50%{opacity:1}}
+      .flow{stroke-dasharray:6 10;animation:f 6s linear infinite}
+      @keyframes f{to{stroke-dashoffset:-160}}
+      @media (prefers-reduced-motion: reduce){.pulse,.flow{animation:none}}
+    </style>
+  </defs>
+  <rect width="1280" height="340" rx="18" fill="url(#bg)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#grid)"/>
+  <rect width="1280" height="340" rx="18" fill="url(#glow)"/>
+
+  <!-- network motif: inference graph, right side -->
+  <g transform="translate(930 70)" fill="none" stroke="#c5dfc9" stroke-width="1.5" stroke-opacity="0.5">
+    <path class="flow" d="M20 40 L140 20 L260 70"/>
+    <path class="flow" d="M20 40 L120 120 L260 70"/>
+    <path class="flow" d="M120 120 L200 190 L300 150"/>
+    <path class="flow" d="M140 20 L200 190"/>
+  </g>
+  <g transform="translate(930 70)">
+    <circle cx="20" cy="40" r="9" fill="#3a7a4e" class="pulse"/>
+    <circle cx="140" cy="20" r="7" fill="#c5dfc9" class="pulse d2"/>
+    <circle cx="260" cy="70" r="10" fill="#3a7a4e" class="pulse d3"/>
+    <circle cx="120" cy="120" r="8" fill="#c5dfc9" class="pulse d4"/>
+    <circle cx="200" cy="190" r="9" fill="#3a7a4e" class="pulse d2"/>
+    <circle cx="300" cy="150" r="6" fill="#c5dfc9" class="pulse"/>
+  </g>
+
+  <text x="64" y="104" class="name">Muhammad Ahmad Zia</text>
+  <text x="66" y="140" class="alias">Ahmad Zia · AI consultant since 2020 · green AI researcher, University of Lahore</text>
+  <text x="66" y="192" class="tag">Cheaper, safer and greener AI for online stores</text>
+  <text x="66" y="222" class="sub">30 open-source tools and agent skills · npm · PyPI · Claude Code, Codex, Cursor</text>
+
+  <g transform="translate(66 252)">
+    <rect width="104" height="34" rx="17" fill="#c5dfc9"/><text x="52" y="22" text-anchor="middle" class="chip">AI cost</text>
+    <rect x="116" width="124" height="34" rx="17" fill="#c5dfc9"/><text x="178" y="22" text-anchor="middle" class="chip">AI security</text>
+    <rect x="252" width="138" height="34" rx="17" fill="#c5dfc9"/><text x="321" y="22" text-anchor="middle" class="chip">AI visibility</text>
+    <rect x="402" width="146" height="34" rx="17" fill="#c5dfc9"/><text x="475" y="22" text-anchor="middle" class="chip">Sustainability</text>
+    <rect x="560" width="112" height="34" rx="17" fill="#3a7a4e"/><text x="616" y="22" text-anchor="middle" class="chip" style="fill:#f3f0e8">Research</text>
+  </g>
+  <text x="1216" y="306" text-anchor="end" class="url">ahmadzia.com</text>
+</svg>

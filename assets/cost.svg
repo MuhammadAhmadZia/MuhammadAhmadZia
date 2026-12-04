@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="76" viewBox="0 0 900 76" role="img" aria-label="AI cost: Cut LLM and inference bills without losing quality">
+  <title>AI cost: Cut LLM and inference bills without losing quality</title>
+  <rect width="900" height="76" rx="14" fill="#f3f0e8"/>
+  <rect x="0" y="0" width="8" height="76" rx="4" fill="#3a7a4e"/>
+  <g transform="translate(24 14)"><rect width="48" height="48" rx="12" fill="#0d2018"/><path d="M8 26h20M18 8v36M24 14h-9a6 6 0 0 0 0 12h6a6 6 0 0 1 0 12h-10" fill="none" stroke="#c5dfc9" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"/></g>
+  <text x="88" y="36" font-family="Georgia,'Times New Roman',serif" font-size="24" font-weight="700" fill="#0d2018">AI cost</text>
+  <text x="88" y="59" font-family="-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="15" fill="#3a5a46">Cut LLM and inference bills without losing quality</text>
+</svg>
