@@ -24,7 +24,7 @@ NPM = ["agent-traffic-gate", "agentic-commerce-readiness", "ai-carbon-report", "
 PYPI = ["model-file-guard", "llm-cost-shield", "shopbot-shield", "rag-content-guard", "green-batch-ai",
         "tabular-model-robustness", "ai-traffic-insights", "sdg-alignment", "greeninfer",
         "green-ai-research-kit", "parallel-inference-tuner"]
-TOOLS = 30
+TOOLS = "30+"
 
 DARK, DARK2, GREEN, MINT, CREAM = "#0d2018", "#16352a", "#3a7a4e", "#c5dfc9", "#f3f0e8"
 SANS = "-apple-system,'Segoe UI',Helvetica,Arial,sans-serif"

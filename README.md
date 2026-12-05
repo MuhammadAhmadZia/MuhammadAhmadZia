@@ -1,5 +1,5 @@
 <!-- Muhammad Ahmad Zia (Ahmad Zia) · AI cost, security and energy optimization for ecommerce · ahmadzia.com -->
-<a href="https://www.ahmadzia.com/?utm_source=github&utm_medium=profile"><img src="assets/header.svg" width="100%" alt="Muhammad Ahmad Zia (Ahmad Zia): AI consultant and green AI researcher. Cheaper, safer and greener AI for online stores, with 30 open-source tools and agent skills."></a>
+<a href="https://www.ahmadzia.com/?utm_source=github&utm_medium=profile"><img src="assets/header.svg" width="100%" alt="Muhammad Ahmad Zia (Ahmad Zia): AI consultant and green AI researcher. Cheaper, safer and greener AI for online stores, with 30+ open-source tools and agent skills."></a>
 
 <p align="center">
 <a href="https://www.ahmadzia.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/website-ahmadzia.com-0d2018?style=for-the-badge" alt="Website ahmadzia.com"></a>
@@ -13,7 +13,7 @@
 
 I help online stores and SaaS teams **spend less on AI, keep their AI safe, and get found by AI search**. I have worked on ecommerce and AI since 2020, and I am a green AI researcher at the University of Lahore, where I study how to make AI inference faster and use less energy.
 
-I release the tools I build as free, MIT-licensed open source: **30 npm and PyPI packages, each with an agent skill** for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents that support the open Agent Skills standard.
+I release the tools I build as free, MIT-licensed open source: **30+ npm and PyPI packages, each with an agent skill** for Claude Code, Codex, Cursor, Gemini CLI, GitHub Copilot and other agents that support the open Agent Skills standard.
 
 - 💸 **Cost:** per-user LLM budgets, caching, cheap-model routing, batch pricing
 - 🛡️ **Security:** prompt injection, poisoned RAG content, unsafe model files, payment logic
@@ -152,7 +152,7 @@ Full list on [Google Scholar](https://scholar.google.com/citations?user=sqjdX2EA
 
 ## Quick answers
 
-**Who is Ahmad Zia?** Muhammad Ahmad Zia (Ahmad Zia) is an AI consultant and green AI researcher at the University of Lahore, Pakistan. He has worked on AI for ecommerce since 2020 and maintains 30 open-source tools for AI cost, AI security, AI search visibility and sustainable ecommerce.
+**Who is Ahmad Zia?** Muhammad Ahmad Zia (Ahmad Zia) is an AI consultant and green AI researcher at the University of Lahore, Pakistan. He has worked on AI for ecommerce since 2020 and maintains 30+ open-source tools for AI cost, AI security, AI search visibility and sustainable ecommerce.
 
 **Are these tools free?** Yes. Every tool here is MIT licensed and free to use in commercial projects. Most run locally with no API calls, so customer data stays on your server.
 
