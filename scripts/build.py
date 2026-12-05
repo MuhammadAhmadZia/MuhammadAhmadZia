@@ -20,7 +20,7 @@ NPM = ["agent-traffic-gate", "agentic-commerce-readiness", "ai-carbon-report", "
        "ai-privacy-check", "ai-ready-audit", "ai-traffic-insights", "astro-ai-ready", "astro-seo-check",
        "dpp-readiness", "green-claims-check", "green-site-audit", "llm-cost-shield", "llm-store-review",
        "payguard-check", "rag-content-guard", "returns-reducer", "right-size-model", "shopbot-shield",
-       "store-bot-accuracy-test", "storefront-vitals", "storeguard-cli", "webmcp-store-tools"]
+       "store-bot-accuracy-test", "storefront-vitals", "vibe-storeguard", "webmcp-store-tools"]
 PYPI = ["model-file-guard", "llm-cost-shield", "shopbot-shield", "rag-content-guard", "green-batch-ai",
         "tabular-model-robustness", "ai-traffic-insights", "sdg-alignment", "greeninfer",
         "green-ai-research-kit", "parallel-inference-tuner"]
