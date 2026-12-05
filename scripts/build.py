@@ -136,7 +136,7 @@ def header_svg(stars):
   <circle class="ring" cx="128" cy="112" r="62" fill="none" stroke="{MINT}" stroke-width="3"/>
   <text x="214" y="70" font-family="{MONO}" font-size="15" letter-spacing="2" fill="{MINT}">@{USER}</text>
   <path class="arc" d="M440 66 C 500 50, 570 52, 640 70" fill="none" stroke="{MINT}" stroke-opacity="0.5" stroke-width="1.5"/>
-  <text x="212" y="128" font-family="{SERIF}" font-size="46" font-weight="700" fill="{CREAM}">Muhammad Ahmad Zia</text>
+  <text x="212" y="128" font-family="{SERIF}" font-size="42" font-weight="700" fill="{CREAM}">Muhammad Ahmad Zia</text>
   <text x="214" y="164" font-family="{SANS}" font-size="18" fill="{MINT}">Cheaper, safer and greener AI for online stores</text>
   <text x="214" y="190" font-family="{SANS}" font-size="14" fill="{CREAM}" fill-opacity="0.7">AI consultant since 2020 · Green AI researcher, University of Lahore</text>
   {''.join(chip_svg)}
