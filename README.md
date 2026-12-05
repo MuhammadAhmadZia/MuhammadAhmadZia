@@ -1,5 +1,5 @@
 <!-- Muhammad Ahmad Zia (Ahmad Zia) · AI cost, security and energy optimization for ecommerce · ahmadzia.com -->
-<a href="https://www.ahmadzia.com/?utm_source=github&utm_medium=profile"><img src="assets/banner.svg" width="100%" alt="Muhammad Ahmad Zia (Ahmad Zia): AI consultant and green AI researcher. Cheaper, safer and greener AI for online stores, with 30 open-source tools and agent skills."></a>
+<a href="https://www.ahmadzia.com/?utm_source=github&utm_medium=profile"><img src="assets/header.svg" width="100%" alt="Muhammad Ahmad Zia (Ahmad Zia): AI consultant and green AI researcher. Cheaper, safer and greener AI for online stores, with 30 open-source tools and agent skills."></a>
 
 <p align="center">
 <a href="https://www.ahmadzia.com/?utm_source=github&utm_medium=profile"><img src="https://img.shields.io/badge/website-ahmadzia.com-0d2018?style=for-the-badge" alt="Website ahmadzia.com"></a>
@@ -19,6 +19,12 @@ I release the tools I build as free, MIT-licensed open source: **30 npm and PyPI
 - 🛡️ **Security:** prompt injection, poisoned RAG content, unsafe model files, payment logic
 - 🔎 **AI visibility:** llms.txt, AI crawler logs, agentic commerce and WebMCP
 - 🌱 **Sustainability:** digital product passports, green claims, returns, AI carbon reports
+
+## The skyline I built this year
+
+<img src="assets/skyline.svg" width="100%" alt="Isometric contribution skyline: each building is one day of GitHub contributions over the last year, taller means more.">
+
+<img src="assets/stats.svg" width="100%" alt="Open-source reach: number of tools, npm and PyPI downloads in the last 30 days, and GitHub stars. Updated daily.">
 
 ## Start here
 
