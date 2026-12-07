@@ -57,10 +57,11 @@ def github():
 def npm_downloads():
     try:
         d = get_json("https://api.npmjs.org/downloads/point/last-month/" + ",".join(NPM))
-        return sum((v or {}).get("downloads", 0) for v in d.values())
+        live = [v for v in d.values() if v]
+        return sum(v.get("downloads", 0) for v in live), len(live)
     except Exception as e:
         print("npm downloads unavailable:", e, file=sys.stderr)
-        return None
+        return None, 0
 
 
 def pypi_downloads():
@@ -264,13 +265,13 @@ def main():
     if cal is None:
         preview = True
         cal = sample_calendar()
-    npm = None if preview else npm_downloads()
+    npm, npm_live = (None, len(NPM)) if preview else npm_downloads()
     pypi = None if preview else pypi_downloads()
     (ASSETS / "header.svg").write_text(header_svg(cal["stars"]))
     (ASSETS / "skyline.svg").write_text(skyline_svg(cal, preview))
     (ASSETS / "stats.svg").write_text(stats_svg([
         ("Tools", str(TOOLS), "free, MIT licensed"),
-        ("npm downloads", fmt(npm), "last 30 days, 23 packages"),
+        ("npm downloads", fmt(npm), f"last 30 days, {npm_live} packages"),
         ("PyPI downloads", fmt(pypi), "last 30 days, 11 packages"),
         ("GitHub stars", fmt(cal["stars"]) if not preview else "new", f"{cal['followers']} followers" if not preview else "across all repos"),
     ]))
